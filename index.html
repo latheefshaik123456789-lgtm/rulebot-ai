@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RuleBot AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+    <div class="logo">
+        🤖 RuleBot AI
+    </div>
+
+    <ul class="menu">
+
+        <li onclick="goHome()">🏠 Home</li>
+
+        <li onclick="newChat()">💬 New Chat</li>
+
+        <li onclick="showFeatures()">⭐ Features</li>
+
+        <li onclick="showAI()">🤖 AI Topics</li>
+
+        <li onclick="showProgramming()">💻 Programming</li>
+
+        <li onclick="showWeb()">🌐 Web Development</li>
+
+        <li onclick="showContact()">📞 Contact</li>
+
+    </ul>
+
+</aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main">
+
+        <div class="header">
+
+            <h1>Welcome to RuleBot AI</h1>
+
+            <p>Your Professional Rule-Based AI Assistant</p>
+
+        </div>
+
+        <!-- ================= Chat Card ================= -->
+
+        <div class="chat-card">
+
+            <!-- Chat Header -->
+
+            <div class="chat-header">
+
+                <div class="ai-profile">
+
+                    <div class="avatar">
+                        🤖
+                    </div>
+
+                    <div>
+
+                        <h3>RuleBot AI</h3>
+
+                        <span class="status">
+                            ● Online
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Chat Messages -->
+
+            <div class="chat-box" id="chatBox">
+
+                <div class="bot-message">
+
+                    👋 Hello!
+
+                    <br><br>
+
+                    Welcome to <b>RuleBot AI</b>.
+
+                    <br><br>
+
+                    I can answer questions about:
+
+                    <br><br>
+
+                    • Artificial Intelligence
+
+                    <br>
+
+                    • HTML
+
+                    <br>
+
+                    • CSS
+
+                    <br>
+
+                    • JavaScript
+
+                    <br>
+
+                    • Python
+
+                    <br>
+
+                    • SQL
+
+                    <br>
+
+                    • Git & GitHub
+
+                    <br>
+
+                    • Web Development
+
+                    <br>
+
+                    • Resume Tips
+
+                </div>
+
+            </div>
+
+            <!-- Suggestion Buttons -->
+
+            <div class="suggestions">
+
+                <button onclick="quickReply('What is AI?')">AI</button>
+
+                <button onclick="quickReply('What is HTML?')">HTML</button>
+
+                <button onclick="quickReply('What is CSS?')">CSS</button>
+
+                <button onclick="quickReply('What is JavaScript?')">JavaScript</button>
+
+                <button onclick="quickReply('What is Python?')">Python</button>
+
+                <button onclick="quickReply('Help')">Help</button>
+
+            </div>
+
+            <!-- Input Area -->
+
+            <div class="input-area">
+
+    <input
+        id="userInput"
+        type="text"
+        placeholder="Ask anything..."
+        autocomplete="off"
+    >
+
+    <button id="sendBtn" title="Send">
+        🚀
+    </button>
+
+    <button onclick="clearChat()" title="Clear Chat">
+        🗑️
+    </button>
+
+</div>
+
+<script src="knowledge.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -2,6 +2,9 @@
 
 A Professional Rule-Based AI Chatbot developed using HTML, CSS, and JavaScript.
 
+## 🌐 Live Demo
+latheefshaik123456789-lgtm.github.io/SAM-AI-Task-1-RuleBot-AI/
+
 ---
 
 ## 📌 Project Overview
